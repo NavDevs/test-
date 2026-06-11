@@ -1,1 +1,2 @@
-console.log("Hello from CollabCode!");
+console.log("hello")
+console.log("hi")
