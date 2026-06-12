@@ -1,2 +1,3 @@
-console.log("hello")
-console.log("hi")
+// Welcome to CollabCode!
+
+console.log("Hello, World!");
